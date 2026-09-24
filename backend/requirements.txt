@@ -1,0 +1,33 @@
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Database
+SQLAlchemy
+PyMySQL
+cryptography
+
+# Authentication & security
+python-jose[cryptography]
+passlib==1.7.4
+bcrypt==4.0.1
+email-validator
+python-dotenv
+slowapi
+
+# AI / LLM
+groq
+
+# Symptom ML
+numpy
+pandas
+scikit-learn
+xgboost
+joblib
+
+# X-ray ML / Computer Vision
+torch
+torchvision
+opencv-python-headless
+Pillow
+matplotlib

@@ -1,0 +1,7 @@
+id="9r6i4e"
+.venv/
+__pycache__/
+*.pyc
+
+.env
+.env.*
