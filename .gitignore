@@ -1,0 +1,90 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python tools
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ML model files
+*.pkl
+*.joblib
+*.h5
+*.keras
+*.pt
+*.pth
+
+# X-ray uploaded/generated files
+backend/uploads/
+backend/results/
+uploads/
+results/
+
+# Logs
+*.log
+
+# Node
+node_modules/
+
+# Frontend build
+frontend/dist/
+frontend/build/
+.next/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Temporary files
+*.tmp
+*.temp
+
+# X-ray training dataset
+backend/data/xray/Normal/
+backend/data/xray/COVID-19/
+backend/data/xray/Tuberculosis/
+backend/data/xray/Viral_Pneumonia/
+
+# X-ray runtime files
+backend/data/xray/uploads/
+backend/data/xray/artifacts/
+
+# Local databases and backups
+*.db
+*.sqlite
+*.sqlite3
+
+# Patient data and private exports
+backend/data/patient_data/
+backend/data/exports/
+
+# Test and coverage outputs
+.coverage
+htmlcov/
+
+# Include required symptom prediction models
+!backend/app/ml/symptom/artifacts/
+!backend/app/ml/symptom/artifacts/*.joblib
+
+# Include required symptom prediction models
+!backend/app/ml/symptom/artifacts/
+!backend/app/ml/symptom/artifacts/*.joblib
